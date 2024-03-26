@@ -80,7 +80,7 @@ General information:
   - https://www.curseforge.com/minecraft/mc-mods/chipped
   - Dependencies:
     - [Resourceful Lib](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib)
-    - [Aethna](https://www.curseforge.com/minecraft/mc-mods/athena) (Breaks with Sodium wihtout Indium)
+    - [Aethna](https://www.curseforge.com/minecraft/mc-mods/athena) (Breaks with Sodium without Indium)
 - Handcrafted
   - https://www.curseforge.com/minecraft/mc-mods/handcrafted
   - Dependencies:
