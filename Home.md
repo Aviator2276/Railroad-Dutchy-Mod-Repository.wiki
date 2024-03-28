@@ -1,9 +1,10 @@
 Welcome to the Railroad-Dutchy-Mod-Repository wiki!
 
 General information:
-- Platform: Java
-- Version: 1.20.1
-- Date Updated: 3/25/2024
+* Platform: Java Fabric
+* Version: 1.20.1
+* Fabric Loader: 0.15.7
+* Date Updated: 3/27/2024
 
 ## Mod List
 ### World Generation
@@ -40,14 +41,6 @@ General information:
   - https://www.curseforge.com/minecraft/mc-mods/copycats
 - Applied Energistics 2
   - https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2
-- Tech Reborn
-  - https://www.curseforge.com/minecraft/mc-mods/techreborn
-  - Dependencies:
-    - [Reborn Core](https://www.curseforge.com/minecraft/mc-mods/reborncore)
-- Modern Industrialization
-  - https://www.curseforge.com/minecraft/mc-mods/modern-industrialization
-  - Dependencies:
-    - [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
 - Waystones
   - https://www.curseforge.com/minecraft/mc-mods/waystones-fabric
   - Dependencies:
