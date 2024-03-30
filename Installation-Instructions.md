@@ -38,13 +38,13 @@ Download the mods from the GitHub Repository:
  * [Latest Release](https://github.com/Aviator2276/Railroad-Dutchy-Mod-Repository/releases/latest) - Latest
  * [Release v1.2.4](https://github.com/Aviator2276/Railroad-Dutchy-Mod-Repository/archive/refs/tags/RD-v1.2.4.zip) - Stable (326 MB)
 
-Then extract all the contents of the downloaded folder. After that, locate the "ClientMods" within the folders. Select all 59 mods (the files with .jar at the end) and CUT.
+Then extract all the contents of the downloaded folder. After that, locate the "ClientMods" within the folders. Select all 60 mods (the files with .jar at the end) and CUT.
 
 Locate the "GAME DIRECTORY" that you set or the default Minecraft location. It should have these files within.
 
 ![Alt Text](https://github.com/Aviator2276/Railroad-Dutchy-Mod-Repository/blob/main/images/img6.png?raw=true)
 
-Enter the "mods" folder where you can then PASTE all 59 mods into.
+Enter the "mods" folder where you can then PASTE all 60 mods.
 
 ![Alt Text](https://github.com/Aviator2276/Railroad-Dutchy-Mod-Repository/blob/main/images/img7.png?raw=true)
 
