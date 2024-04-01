@@ -1,10 +1,10 @@
 Welcome to the Railroad-Dutchy-Mod-Repository wiki!
 
 General information:
-* Platform: Java Fabric
-* Version: 1.20.1
-* Fabric Loader: 0.15.7
-* Date Updated: 3/27/2024
+- Platform: Java Fabric
+- Version: 1.20.1
+- Fabric Loader: 0.15.7
+- Date Updated: 3/27/2024
 
 ## Mod List
 ### World Generation
@@ -26,6 +26,7 @@ General information:
     - [Lithostitched](https://www.curseforge.com/minecraft/mc-mods/lithostitched)
 - Structory
   - https://www.curseforge.com/minecraft/mc-mods/structory
+
 ### Technology and Science
 - CC: Tweaked
   - https://www.curseforge.com/minecraft/mc-mods/cc-tweaked
@@ -43,6 +44,10 @@ General information:
     - [Botarium](https://www.curseforge.com/minecraft/mc-mods/botarium/files/all?page=1&pageSize=20&version=1.20.1&gameVersionTypeId=4)
 - Create: Copycats+
   - https://www.curseforge.com/minecraft/mc-mods/copycats
+- Immersive Aircrafts
+  - https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft
+  - Dependencies:
+    - [Man of Many Planes](https://www.curseforge.com/minecraft/mc-mods/man-of-many-planes)
 - Applied Energistics 2
   - https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2
 - Modern Industrialization
@@ -131,6 +136,8 @@ General information:
   - https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks
 - Polymorph
   - https://www.curseforge.com/minecraft/mc-mods/polymorph
+- Trinkets
+  - https://www.curseforge.com/minecraft/mc-mods/trinkets
 
 ### Main Dependencies
 - Fabric API
